@@ -139,7 +139,7 @@
                   },
                   {
                       "path":  "index.html",
-                      "sha256":  "7ae0fe7d4f65b62b12b12f954b5b5bcbe2e8e685f25ffe129f11c8d3ef11ef3f",
+                      "sha256":  "a377f15e2fcfc17802b621025f4a5258f71507f35d0ad4e407af4837d16c5603",
                       "bytes":  40826
                   },
                   {
@@ -154,13 +154,13 @@
                   },
                   {
                       "path":  "WebSizeReport.json",
-                      "sha256":  "41c1660fe7d588e7b09f028f78f7fcc445bc72f347f5c9d801e26ba70f5164d4",
+                      "sha256":  "ac52f91b54f899f9abddbe335723c3d689d902f9955f2e96fd55e7353d921882",
                       "bytes":  370491
                   },
                   {
                       "path":  "Assets.pack",
-                      "sha256":  "0fee2323e3e8cff997c990905ee0a26db6bda2727cce9aa2eb6bbcc9e5107d08",
-                      "bytes":  43247611
+                      "sha256":  "248a2662a657464ca50caaa819d7229b54d4e954e79cb8693a10d88354bfe900",
+                      "bytes":  43247810
                   },
                   {
                       "path":  ".nojekyll",
@@ -174,13 +174,13 @@
                   },
                   {
                       "path":  "HREngine.wasm",
-                      "sha256":  "8e4b12da1fe1d805c090f33a764fefd649d5b385539a20b4103e8836a2e66cc7",
-                      "bytes":  6167836
+                      "sha256":  "f5b96c68caac8d4df8b69913a9dafa3b6ec0a55f1ed24fb5d6e78794a208253b",
+                      "bytes":  6195325
                   },
                   {
                       "path":  "HREngine.js",
-                      "sha256":  "5c0ee4cf083f2d949f95d87ece60317cbdbe12947b718c5894a10e9c1efc5c48",
-                      "bytes":  203630
+                      "sha256":  "9b9d5d54e80aebb7fa64581830deb8b2d05708f06b9a0e06dad9e2697f304d5c",
+                      "bytes":  203629
                   },
                   {
                       "path":  "Credits.html",

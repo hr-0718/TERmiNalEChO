@@ -5,9 +5,9 @@
     "backend":  "WebGPU",
     "configuration":  "Release",
     "measured":  {
-                     "startupUncompressedBytes":  49717842,
-                     "cookedAssetBytes":  43189019,
-                     "packBytes":  43247611,
+                     "startupUncompressedBytes":  49745529,
+                     "cookedAssetBytes":  43189218,
+                     "packBytes":  43247810,
                      "startupFiles":  [
                                           {
                                               "path":  "index.html",
@@ -15,15 +15,15 @@
                                           },
                                           {
                                               "path":  "HREngine.js",
-                                              "bytes":  203630
+                                              "bytes":  203629
                                           },
                                           {
                                               "path":  "HREngine.wasm",
-                                              "bytes":  6167836
+                                              "bytes":  6195325
                                           },
                                           {
                                               "path":  "Assets.pack",
-                                              "bytes":  43247611
+                                              "bytes":  43247810
                                           },
                                           {
                                               "path":  "Files/teruneko-line.png",
@@ -5354,7 +5354,7 @@
                                     },
                                     {
                                         "path":  "Assets/Text/text.heText",
-                                        "bytes":  30961,
+                                        "bytes":  31160,
                                         "offset":  31253226,
                                         "kind":  "hetext",
                                         "compressed":  true
@@ -5362,875 +5362,875 @@
                                     {
                                         "path":  "Assets/Textures/Accessory/Acc/BaseColor.png",
                                         "bytes":  44835,
-                                        "offset":  31284187,
+                                        "offset":  31284386,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Accessory/Acc/Glow_data.png",
                                         "bytes":  9705,
-                                        "offset":  31329022,
+                                        "offset":  31329221,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Accessory/Acc/Surface_data.png",
                                         "bytes":  122138,
-                                        "offset":  31338727,
+                                        "offset":  31338926,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/black.png",
                                         "bytes":  37,
-                                        "offset":  31460865,
+                                        "offset":  31461064,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Chase/Obstacles/BaseColor.png",
                                         "bytes":  357958,
-                                        "offset":  31460902,
+                                        "offset":  31461101,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Chase/Obstacles/Emissive.png",
                                         "bytes":  14524,
-                                        "offset":  31818860,
+                                        "offset":  31819059,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Chase/Obstacles/Surface_data.png",
                                         "bytes":  112494,
-                                        "offset":  31833384,
+                                        "offset":  31833583,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Chase/Segment/BaseColor.png",
                                         "bytes":  389605,
-                                        "offset":  31945878,
+                                        "offset":  31946077,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Chase/Segment/Emissive.png",
                                         "bytes":  22945,
-                                        "offset":  32335483,
+                                        "offset":  32335682,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Chase/Segment/Surface_data.png",
                                         "bytes":  113099,
-                                        "offset":  32358428,
+                                        "offset":  32358627,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Combat/Enemies/BaseColorAlpha.png",
                                         "bytes":  4181,
-                                        "offset":  32471527,
+                                        "offset":  32471726,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Combat/Room/BaseColor.png",
                                         "bytes":  381767,
-                                        "offset":  32475708,
+                                        "offset":  32475907,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Combat/Room/Emissive.png",
                                         "bytes":  41494,
-                                        "offset":  32857475,
+                                        "offset":  32857674,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Combat/Room/Surface_data.png",
                                         "bytes":  126411,
-                                        "offset":  32898969,
+                                        "offset":  32899168,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Combat/Screen/BaseColor.png",
                                         "bytes":  11803,
-                                        "offset":  33025380,
+                                        "offset":  33025579,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Combat/Screen/Emissive.png",
                                         "bytes":  118918,
-                                        "offset":  33037183,
+                                        "offset":  33037382,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Combat/Screen/Surface_data.png",
                                         "bytes":  124,
-                                        "offset":  33156101,
+                                        "offset":  33156300,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Combat/SimBG/BaseColorAlpha.png",
                                         "bytes":  18034,
-                                        "offset":  33156225,
+                                        "offset":  33156424,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Editor/draw.png",
                                         "bytes":  8842,
-                                        "offset":  33174259,
+                                        "offset":  33174458,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Editor/rot.png",
                                         "bytes":  8032,
-                                        "offset":  33183101,
+                                        "offset":  33183300,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Editor/sca.png",
                                         "bytes":  7478,
-                                        "offset":  33191133,
+                                        "offset":  33191332,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Editor/static.png",
                                         "bytes":  7027,
-                                        "offset":  33198611,
+                                        "offset":  33198810,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Editor/terrain_brush.png",
                                         "bytes":  3408,
-                                        "offset":  33205638,
+                                        "offset":  33205837,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Editor/trans.png",
                                         "bytes":  5972,
-                                        "offset":  33209046,
+                                        "offset":  33209245,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Editor/univ.png",
                                         "bytes":  9864,
-                                        "offset":  33215018,
+                                        "offset":  33215217,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Editor/update.png",
                                         "bytes":  7182,
-                                        "offset":  33224882,
+                                        "offset":  33225081,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/EventKit/Kit/BaseColor.png",
                                         "bytes":  405852,
-                                        "offset":  33232064,
+                                        "offset":  33232263,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/EventKit/Kit/Emissive.png",
                                         "bytes":  15386,
-                                        "offset":  33637916,
+                                        "offset":  33638115,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/EventKit/Kit/Surface_data.png",
                                         "bytes":  115484,
-                                        "offset":  33653302,
+                                        "offset":  33653501,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Flight/Gates/BaseColor.png",
                                         "bytes":  73996,
-                                        "offset":  33768786,
+                                        "offset":  33768985,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Flight/Gates/Emissive.png",
                                         "bytes":  8107,
-                                        "offset":  33842782,
+                                        "offset":  33842981,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Flight/Gates/Surface_data.png",
                                         "bytes":  74049,
-                                        "offset":  33850889,
+                                        "offset":  33851088,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Flight/Segment/BaseColor.png",
                                         "bytes":  322524,
-                                        "offset":  33924938,
+                                        "offset":  33925137,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Flight/Segment/Emissive.png",
                                         "bytes":  22566,
-                                        "offset":  34247462,
+                                        "offset":  34247661,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Flight/Segment/Surface_data.png",
                                         "bytes":  115413,
-                                        "offset":  34270028,
+                                        "offset":  34270227,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/HomeB/Furniture/BaseColor.png",
                                         "bytes":  460052,
-                                        "offset":  34385441,
+                                        "offset":  34385640,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/HomeB/Furniture/Emissive.png",
                                         "bytes":  55378,
-                                        "offset":  34845493,
+                                        "offset":  34845692,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/HomeB/Furniture/Surface_data.png",
                                         "bytes":  136810,
-                                        "offset":  34900871,
+                                        "offset":  34901070,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/HomeB/Room/BaseColor.png",
                                         "bytes":  403447,
-                                        "offset":  35037681,
+                                        "offset":  35037880,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/HomeB/Room/Emissive.png",
                                         "bytes":  18716,
-                                        "offset":  35441128,
+                                        "offset":  35441327,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/HomeB/Room/Surface_data.png",
                                         "bytes":  103752,
-                                        "offset":  35459844,
+                                        "offset":  35460043,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/HomeB/Toys/BaseColor.png",
                                         "bytes":  397204,
-                                        "offset":  35563596,
+                                        "offset":  35563795,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/HomeB/Toys/Emissive.png",
                                         "bytes":  16321,
-                                        "offset":  35960800,
+                                        "offset":  35960999,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/HomeB/Toys/Surface_data.png",
                                         "bytes":  95785,
-                                        "offset":  35977121,
+                                        "offset":  35977320,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/HomeN/Furniture/BaseColor.png",
                                         "bytes":  434864,
-                                        "offset":  36072906,
+                                        "offset":  36073105,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/HomeN/Furniture/Emissive.png",
                                         "bytes":  49262,
-                                        "offset":  36507770,
+                                        "offset":  36507969,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/HomeN/Furniture/Surface_data.png",
                                         "bytes":  133292,
-                                        "offset":  36557032,
+                                        "offset":  36557231,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/HomeN/Room/BaseColor.png",
                                         "bytes":  421006,
-                                        "offset":  36690324,
+                                        "offset":  36690523,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/HomeN/Room/Emissive.png",
                                         "bytes":  27410,
-                                        "offset":  37111330,
+                                        "offset":  37111529,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/HomeN/Room/Surface_data.png",
                                         "bytes":  120932,
-                                        "offset":  37138740,
+                                        "offset":  37138939,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/HomeN/Toys/BaseColor.png",
                                         "bytes":  404455,
-                                        "offset":  37259672,
+                                        "offset":  37259871,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/HomeN/Toys/Emissive.png",
                                         "bytes":  18710,
-                                        "offset":  37664127,
+                                        "offset":  37664326,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/HomeN/Toys/Surface_data.png",
                                         "bytes":  97312,
-                                        "offset":  37682837,
+                                        "offset":  37683036,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/HRE/SkyGradient.png",
                                         "bytes":  347,
-                                        "offset":  37780149,
+                                        "offset":  37780348,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/HRE/White.png",
                                         "bytes":  36,
-                                        "offset":  37780496,
+                                        "offset":  37780695,
                                         "kind":  "png",
                                         "compressed":  false
                                     },
                                     {
                                         "path":  "Assets/Textures/Meet/Room/BaseColor.png",
                                         "bytes":  374335,
-                                        "offset":  37780532,
+                                        "offset":  37780731,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Meet/Room/Emissive.png",
                                         "bytes":  29504,
-                                        "offset":  38154867,
+                                        "offset":  38155066,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Meet/Room/Surface_data.png",
                                         "bytes":  109467,
-                                        "offset":  38184371,
+                                        "offset":  38184570,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/nml.png",
                                         "bytes":  36,
-                                        "offset":  38293838,
+                                        "offset":  38294037,
                                         "kind":  "png",
                                         "compressed":  false
                                     },
                                     {
                                         "path":  "Assets/Textures/Photo/Backdrop/BaseColor.png",
                                         "bytes":  47,
-                                        "offset":  38293874,
+                                        "offset":  38294073,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Photo/Backdrop/Emissive.png",
                                         "bytes":  44,
-                                        "offset":  38293921,
+                                        "offset":  38294120,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Photo/Backdrop/Surface_data.png",
                                         "bytes":  45,
-                                        "offset":  38293965,
+                                        "offset":  38294164,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Plaza/Room/BaseColor.png",
                                         "bytes":  291664,
-                                        "offset":  38294010,
+                                        "offset":  38294209,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Plaza/Room/Emissive.png",
                                         "bytes":  45410,
-                                        "offset":  38585674,
+                                        "offset":  38585873,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Plaza/Room/Surface_data.png",
                                         "bytes":  111174,
-                                        "offset":  38631084,
+                                        "offset":  38631283,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Standby/Room/BaseColor.png",
                                         "bytes":  367555,
-                                        "offset":  38742258,
+                                        "offset":  38742457,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Standby/Room/Emissive.png",
                                         "bytes":  21669,
-                                        "offset":  39109813,
+                                        "offset":  39110012,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Standby/Room/Surface_data.png",
                                         "bytes":  99422,
-                                        "offset":  39131482,
+                                        "offset":  39131681,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Studio/Room/BaseColor.png",
                                         "bytes":  446119,
-                                        "offset":  39230904,
+                                        "offset":  39231103,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Studio/Room/Emissive.png",
                                         "bytes":  41754,
-                                        "offset":  39677023,
+                                        "offset":  39677222,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Studio/Room/Surface_data.png",
                                         "bytes":  135573,
-                                        "offset":  39718777,
+                                        "offset":  39718976,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/TeRNeCo/Body/BaseColor.png",
                                         "bytes":  312442,
-                                        "offset":  39854350,
+                                        "offset":  39854549,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/TeRNeCo/Faces/TeNeFace_test_02/BaseColor.png",
                                         "bytes":  25078,
-                                        "offset":  40166792,
+                                        "offset":  40166991,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/TeRNeCo/Faces/TN_Aim/BaseColor.png",
                                         "bytes":  6602,
-                                        "offset":  40191870,
+                                        "offset":  40192069,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/TeRNeCo/Faces/TN_Angry/BaseColor.png",
                                         "bytes":  15648,
-                                        "offset":  40198472,
+                                        "offset":  40198671,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/TeRNeCo/Faces/TN_Ase/BaseColor.png",
                                         "bytes":  33824,
-                                        "offset":  40214120,
+                                        "offset":  40214319,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/TeRNeCo/Faces/TN_Gao/BaseColor.png",
                                         "bytes":  32438,
-                                        "offset":  40247944,
+                                        "offset":  40248143,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/TeRNeCo/Faces/TN_Happy/BaseColor.png",
                                         "bytes":  28848,
-                                        "offset":  40280382,
+                                        "offset":  40280581,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/TeRNeCo/Faces/TN_Mu/BaseColor.png",
                                         "bytes":  5485,
-                                        "offset":  40309230,
+                                        "offset":  40309429,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/TeRNeCo/Faces/TN_Niya/BaseColor.png",
                                         "bytes":  28211,
-                                        "offset":  40314715,
+                                        "offset":  40314914,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/TeRNeCo/Faces/TN_Shobon/BaseColor.png",
                                         "bytes":  5876,
-                                        "offset":  40342926,
+                                        "offset":  40343125,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/TeRNeCo/Faces/TN_Sleep/BaseColor.png",
                                         "bytes":  6357,
-                                        "offset":  40348802,
+                                        "offset":  40349001,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/TeRNeCo/Glow/Mask_data.png",
                                         "bytes":  28472,
-                                        "offset":  40355159,
+                                        "offset":  40355358,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/TeRNeCo/Silhouette/BaseColorAlpha.png",
                                         "bytes":  16288,
-                                        "offset":  40383631,
+                                        "offset":  40383830,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/TeRNeCo/Surface/Surface_data.png",
                                         "bytes":  133055,
-                                        "offset":  40399919,
+                                        "offset":  40400118,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Furniture/BaseColor.png",
                                         "bytes":  414171,
-                                        "offset":  40532974,
+                                        "offset":  40533173,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Furniture/Emissive.png",
                                         "bytes":  43731,
-                                        "offset":  40947145,
+                                        "offset":  40947344,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Furniture/Surface_data.png",
                                         "bytes":  120706,
-                                        "offset":  40990876,
+                                        "offset":  40991075,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Props/BaseColor.png",
                                         "bytes":  357744,
-                                        "offset":  41111582,
+                                        "offset":  41111781,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Props/Emissive.png",
                                         "bytes":  31323,
-                                        "offset":  41469326,
+                                        "offset":  41469525,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Props/Surface_data.png",
                                         "bytes":  97187,
-                                        "offset":  41500649,
+                                        "offset":  41500848,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Room/BaseColor.png",
                                         "bytes":  420034,
-                                        "offset":  41597836,
+                                        "offset":  41598035,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Room/Emissive.png",
                                         "bytes":  28561,
-                                        "offset":  42017870,
+                                        "offset":  42018069,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Room/Surface_data.png",
                                         "bytes":  115007,
-                                        "offset":  42046431,
+                                        "offset":  42046630,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Screen/BaseColor.png",
                                         "bytes":  191,
-                                        "offset":  42161438,
+                                        "offset":  42161637,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Screen/Emissive.png",
                                         "bytes":  6465,
-                                        "offset":  42161629,
+                                        "offset":  42161828,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Screen/Surface_data.png",
                                         "bytes":  105,
-                                        "offset":  42168094,
+                                        "offset":  42168293,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Screen_ArrowDown/BaseColor.png",
                                         "bytes":  162,
-                                        "offset":  42168199,
+                                        "offset":  42168398,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Screen_ArrowDown/Emissive.png",
                                         "bytes":  35456,
-                                        "offset":  42168361,
+                                        "offset":  42168560,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Screen_ArrowLeft/BaseColor.png",
                                         "bytes":  162,
-                                        "offset":  42203817,
+                                        "offset":  42204016,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Screen_ArrowLeft/Emissive.png",
                                         "bytes":  43879,
-                                        "offset":  42203979,
+                                        "offset":  42204178,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Screen_ArrowRight/BaseColor.png",
                                         "bytes":  162,
-                                        "offset":  42247858,
+                                        "offset":  42248057,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Screen_ArrowRight/Emissive.png",
                                         "bytes":  43791,
-                                        "offset":  42248020,
+                                        "offset":  42248219,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Screen_ArrowUp/BaseColor.png",
                                         "bytes":  162,
-                                        "offset":  42291811,
+                                        "offset":  42292010,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Screen_ArrowUp/Emissive.png",
                                         "bytes":  35281,
-                                        "offset":  42291973,
+                                        "offset":  42292172,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Screen_Drone/BaseColor.png",
                                         "bytes":  162,
-                                        "offset":  42327254,
+                                        "offset":  42327453,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Screen_Drone/Emissive.png",
                                         "bytes":  42523,
-                                        "offset":  42327416,
+                                        "offset":  42327615,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Screen_Dummy/BaseColor.png",
                                         "bytes":  162,
-                                        "offset":  42369939,
+                                        "offset":  42370138,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Screen_Dummy/Emissive.png",
                                         "bytes":  37486,
-                                        "offset":  42370101,
+                                        "offset":  42370300,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Screen_Idle/BaseColor.png",
                                         "bytes":  162,
-                                        "offset":  42407587,
+                                        "offset":  42407786,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Screen_Idle/Emissive.png",
                                         "bytes":  124248,
-                                        "offset":  42407749,
+                                        "offset":  42407948,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Screen_Ring/BaseColor.png",
                                         "bytes":  162,
-                                        "offset":  42531997,
+                                        "offset":  42532196,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Screen_Ring/Emissive.png",
                                         "bytes":  48534,
-                                        "offset":  42532159,
+                                        "offset":  42532358,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Screen_Sync/BaseColor.png",
                                         "bytes":  162,
-                                        "offset":  42580693,
+                                        "offset":  42580892,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/Screen_Sync/Emissive.png",
                                         "bytes":  49831,
-                                        "offset":  42580855,
+                                        "offset":  42581054,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/ShotGlow/BaseColor.png",
                                         "bytes":  41,
-                                        "offset":  42630686,
+                                        "offset":  42630885,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/Training/ShotGlow/Emissive.png",
                                         "bytes":  41,
-                                        "offset":  42630727,
+                                        "offset":  42630926,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/TrainKit/Kit/BaseColor.png",
                                         "bytes":  345961,
-                                        "offset":  42630768,
+                                        "offset":  42630967,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/TrainKit/Kit/Emissive.png",
                                         "bytes":  44950,
-                                        "offset":  42976729,
+                                        "offset":  42976928,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/TrainKit/Kit/Surface_data.png",
                                         "bytes":  101025,
-                                        "offset":  43021679,
+                                        "offset":  43021878,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/UI/Gradient/BaseColorAlpha.png",
                                         "bytes":  318,
-                                        "offset":  43122704,
+                                        "offset":  43122903,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/UI/Icons/BaseColorAlpha.png",
                                         "bytes":  87037,
-                                        "offset":  43123022,
+                                        "offset":  43123221,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/UI/Minigame/BaseColorAlpha.png",
                                         "bytes":  33150,
-                                        "offset":  43210059,
+                                        "offset":  43210258,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/UI/Ruler/BaseColorAlpha.png",
                                         "bytes":  183,
-                                        "offset":  43243209,
+                                        "offset":  43243408,
                                         "kind":  "png",
                                         "compressed":  true
                                     },
                                     {
                                         "path":  "Assets/Textures/UI/Scan/BaseColorAlpha.png",
                                         "bytes":  4219,
-                                        "offset":  43243392,
+                                        "offset":  43243591,
                                         "kind":  "png",
                                         "compressed":  true
                                     }
@@ -6238,7 +6238,7 @@
                  },
     "transfer":  {
                      "compressedBytes":  null,
-                     "uncompressedUpperBoundBytes":  49717842,
+                     "uncompressedUpperBoundBytes":  49745529,
                      "status":  "Hosting compression is not measured locally; no precompressed alternative is required."
                  },
     "memory":  {
